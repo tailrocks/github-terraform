@@ -112,6 +112,11 @@ import {
 }
 
 import {
+  to = module.repository_policy.github_repository.managed_settings["rigweft"]
+  id = "rigweft"
+}
+
+import {
   to = module.repository_policy.github_repository.managed_settings["rust-repository-policy"]
   id = "rust-repository-policy"
 }
@@ -755,4 +760,14 @@ import {
 import {
   to = github_repository_environment_deployment_policy.velnor_new_release_tools_tags
   id = "velnor-new:release:67467710"
+}
+
+import {
+  to = module.repository_policy.github_repository_ruleset.protect_main["rigweft"]
+  id = "rigweft:28604785"
+}
+
+import {
+  to = module.repository_policy.github_repository_ruleset.protect_tags["rigweft"]
+  id = "rigweft:28604782"
 }
