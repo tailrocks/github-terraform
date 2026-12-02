@@ -10,7 +10,7 @@ check "mandatory_target_repositories_present" {
       "holla-apt", "homebrew-holla", "homebrew-parallax", "homebrew-ruxel",
       "homebrew-tablerock", "homebrew-velnor-legacy", "jambalaya", "parallax",
       "parallax-telemetry-playground", "pg-bigdecimal", "pgquill",
-      "renovate-rust", "repo-scan", "rust-repository-policy", "ruxel",
+      "renovate-rust", "repo-scan", "rigweft", "rust-repository-policy", "ruxel",
       "schemalane", "tablerock", "tailrocks-asd-ste100-skills",
       "tailrocks-code-quality-skills", "tailrocks-contribution-skills",
       "tailrocks-gradle-conventions", "tailrocks-logo",
@@ -24,7 +24,7 @@ check "mandatory_target_repositories_present" {
       "tracing-request-level", "tuiscotti", "velnor-actions-fixture-legacy",
       "velnor-apt-legacy", "velnor-lab", "velnor-legacy", "velnor-new", "vision",
     ])
-    error_message = "repository_policies must contain exactly the 49 managed tailrocks repositories."
+    error_message = "repository_policies must contain exactly the 50 managed tailrocks repositories."
   }
 }
 

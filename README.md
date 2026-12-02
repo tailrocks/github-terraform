@@ -1,7 +1,7 @@
 # github-terraform
 
 Manages GitHub repository settings and branch/tag protection for the
-`tailrocks` organization: 49 repositories, each with repository merge
+`tailrocks` organization: 50 repositories, each with repository merge
 settings plus `protect-main` and `protect-tags` rulesets, and optional
 per-repository tag-creation rulesets. Two exceptions: archived repositories
 (`archived = true`) get no managed settings, because GitHub refuses changes to
@@ -19,7 +19,7 @@ them, and private repositories get no rulesets, because the free plan returns
   `main` and tag `tools-v*` deployments).
 - `modules/repository-policy/` — shared policy module (identical across orgs).
 - `checks.tf` — invariant guards (no scripts).
-- `imports.tf` — bootstrap import triples (one per repo: settings + 2 rulesets).
+- `imports.tf` — imports for existing repository settings and rulesets.
 - `providers.tf`, `versions.tf`, `outputs.tf` — provider, pins, outputs.
 
 ## Authentication
@@ -44,8 +44,8 @@ settings, Actions policies, and runner group in `organization.tf`.
    allowlist check in `checks.tf`. Always add the name to the mandatory list
    in `mandatory_target_repositories_present` in `checks.tf` (updating its
    count and message).
-2. Add one import triple (settings + `protect_main` + `protect_tags`) to
-   `imports.tf` using the live numeric ruleset IDs. A private repository gets
+2. Add imports for settings and any existing `protect_main` and `protect_tags` rulesets to
+   `imports.tf` using the live numeric ruleset IDs. The module creates missing rulesets. A private repository gets
    only the settings import; an archived one gets only the two ruleset imports.
 3. Set the pull-request creation policy, which the provider cannot manage yet
    (integrations/terraform-provider-github#3479):

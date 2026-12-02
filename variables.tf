@@ -251,6 +251,11 @@ variable "repository_policies" {
       visibility      = "public"
       required_checks = ["Required"]
     }
+    "rigweft" = {
+      visibility          = "public"
+      required_checks     = ["DCO", "Required"]
+      required_check_apps = { DCO = 974774 }
+    }
     "rust-repository-policy" = {
       visibility      = "public"
       required_checks = []
