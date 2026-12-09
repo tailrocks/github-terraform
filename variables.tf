@@ -395,6 +395,12 @@ variable "repository_policies" {
       visibility      = "public"
       required_checks = ["DCO", "Required"]
     }
+    "trailrock" = {
+      # local.check_templates.dco_required; public per ChainArgos plan 10 TD1 (Apache-2.0 open-source audit crates)
+      visibility          = "public"
+      required_checks     = ["DCO", "Required"]
+      required_check_apps = { DCO = 974774 }
+    }
     "tracing-request-level" = {
       # local.check_templates.dco_required
       visibility          = "public"
@@ -487,7 +493,7 @@ variable "velnor_runner_groups" {
   # Live groups 4 and 5, read 2026-11-28 from orgs/tailrocks/actions/runner-groups.
   default = {
     "velnor-ci" = {
-      repositories = ["ruxel", "termpane", "tuiscotti", "velnor-lab", "velnor-new"]
+      repositories = ["ruxel", "termpane", "trailrock", "tuiscotti", "velnor-lab", "velnor-new"]
     }
     "velnor-ci-trusted" = {
       repositories = ["velnor-new"]
