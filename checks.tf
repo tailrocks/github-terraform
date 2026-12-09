@@ -21,10 +21,10 @@ check "mandatory_target_repositories_present" {
       "tailrocks-sqldiff", "tailrocks-typescript-skills", "taskrock",
       "taskrock-plugins",
       "terminal-components-claude", "termpane", "termrock", "termrock-legacy",
-      "tracing-request-level", "tuiscotti", "velnor-actions-fixture-legacy",
+      "tracing-request-level", "trailrock", "tuiscotti", "velnor-actions-fixture-legacy",
       "velnor-apt-legacy", "velnor-lab", "velnor-legacy", "velnor-new", "vision",
     ])
-    error_message = "repository_policies must contain exactly the 50 managed tailrocks repositories."
+    error_message = "repository_policies must contain exactly the 51 managed tailrocks repositories."
   }
 }
 

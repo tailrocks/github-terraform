@@ -231,6 +231,11 @@ import {
 }
 
 import {
+  to = module.repository_policy.github_repository.managed_settings["trailrock"]
+  id = "trailrock"
+}
+
+import {
   to = module.repository_policy.github_repository.managed_settings["tracing-request-level"]
   id = "tracing-request-level"
 }
