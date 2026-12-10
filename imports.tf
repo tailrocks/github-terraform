@@ -776,3 +776,8 @@ import {
   to = module.repository_policy.github_repository_ruleset.protect_tags["rigweft"]
   id = "rigweft:28604782"
 }
+
+import {
+  to = module.repository_policy.github_repository.managed_settings["weavelane"]
+  id = "weavelane"
+}

@@ -23,8 +23,9 @@ check "mandatory_target_repositories_present" {
       "terminal-components-claude", "termpane", "termrock", "termrock-legacy",
       "tracing-request-level", "trailrock", "tuiscotti", "velnor-actions-fixture-legacy",
       "velnor-apt-legacy", "velnor-lab", "velnor-legacy", "velnor-new", "vision",
+      "weavelane",
     ])
-    error_message = "repository_policies must contain exactly the 51 managed tailrocks repositories."
+    error_message = "repository_policies must contain exactly the 52 managed tailrocks repositories."
   }
 }
 
