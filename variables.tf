@@ -481,6 +481,12 @@ variable "repository_policies" {
       required_checks = []
       no_ci_reason    = "No CI workflow currently emits a status context."
     }
+    "weavelane" = {
+      # local.check_templates.dco_required; private
+      visibility          = "private"
+      required_checks     = ["DCO", "Required"]
+      required_check_apps = { DCO = 974774 }
+    }
   }
 }
 
@@ -493,7 +499,7 @@ variable "velnor_runner_groups" {
   # Live groups 4 and 5, read 2026-11-28 from orgs/tailrocks/actions/runner-groups.
   default = {
     "velnor-ci" = {
-      repositories = ["ruxel", "termpane", "trailrock", "tuiscotti", "velnor-lab", "velnor-new"]
+      repositories = ["ruxel", "termpane", "trailrock", "tuiscotti", "velnor-lab", "velnor-new", "weavelane"]
     }
     "velnor-ci-trusted" = {
       repositories = ["velnor-new"]
