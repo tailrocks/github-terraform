@@ -45,16 +45,18 @@ resource "github_actions_organization_permissions" "tailrocks" {
 resource "github_actions_organization_workflow_permissions" "tailrocks" {
   organization_slug = var.github_organization
 
-  default_workflow_permissions     = "write"
-  can_approve_pull_request_reviews = true
+  default_workflow_permissions     = "read"
+  can_approve_pull_request_reviews = false
 }
 
 # GitHub assigns the group IDs; imports.tf imports each group by its ID.
 resource "github_actions_runner_group" "velnor" {
   for_each = var.velnor_runner_groups
 
-  name                       = each.key
-  visibility                 = "selected"
+  name       = each.key
+  visibility = "selected"
+  # Must stay true while any member is public: velnor-ci holds ruxel, termpane, trailrock,
+  # tuiscotti, velnor-lab and velnor-new, and false would cut them off the runners.
   allows_public_repositories = true
   restricted_to_workflows    = length(each.value.selected_workflows) > 0
   selected_workflows         = each.value.selected_workflows

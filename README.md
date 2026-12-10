@@ -96,7 +96,8 @@ Each `repository_policies` entry may also set:
 - `organization.tf` manages the org profile (`github_organization_settings`),
   Actions availability/allow policy (`github_actions_organization_permissions`),
   default `GITHUB_TOKEN` workflow permissions
-  (`github_actions_organization_workflow_permissions`), and the Velnor runner
+  (`github_actions_organization_workflow_permissions`: read-only, workflows never
+  approve pull requests, and every job that writes declares its own `permissions:`), and the Velnor runner
   groups `velnor-ci` and `velnor-ci-trusted` (`var.velnor_runner_groups`: each
   group has a repository list that must be a subset of `repository_policies`;
   a non-empty `selected_workflows` list also restricts the group to those
