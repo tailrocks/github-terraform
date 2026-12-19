@@ -450,8 +450,8 @@ variable "repository_policies" {
       admin_pull_request_bypass = true
       protect_tags_update       = true
       # Batched queue, as live (ruleset 24396608, read 2026-12-20): ALLGREEN, so every entry of a
-      # group must pass (velnor-new docs/proposed/velnor-runner-architecture.md); up to 5 entries
-      # build and 5 merge per run.
+      # group must pass, as the velnor-new runner proposal recommends (Q4); up to 5 entries build
+      # and 5 merge per run.
       merge_queue = {
         grouping_strategy                 = "ALLGREEN"
         max_entries_to_build              = 5
