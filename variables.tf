@@ -322,6 +322,8 @@ variable "repository_policies" {
       required_checks = ["Required"]
     }
     "tailrocks-rust-skills" = {
+      # Replaced by the plugin rust in tailrocks/tailrocks-plugins.
+      archived        = true
       visibility      = "public"
       required_checks = ["Required"]
     }
@@ -447,10 +449,11 @@ variable "repository_policies" {
       # Owner approved 2026-11-19: admin merges for rare critical-path cases.
       admin_pull_request_bypass = true
       protect_tags_update       = true
-      # Batched queue, as live (ruleset 24396608, read 2026-11-28): HEADGREEN, so only the newest
-      # entry of a group must pass; up to 5 entries build and 5 merge per run.
+      # Batched queue, as live (ruleset 24396608, read 2026-12-20): ALLGREEN, so every entry of a
+      # group must pass, as the velnor-new runner proposal recommends (Q4); up to 5 entries build
+      # and 5 merge per run.
       merge_queue = {
-        grouping_strategy                 = "HEADGREEN"
+        grouping_strategy                 = "ALLGREEN"
         max_entries_to_build              = 5
         max_entries_to_merge              = 5
         min_entries_to_merge              = 1

@@ -179,11 +179,6 @@ import {
 }
 
 import {
-  to = module.repository_policy.github_repository.managed_settings["tailrocks-rust-skills"]
-  id = "tailrocks-rust-skills"
-}
-
-import {
   to = module.repository_policy.github_repository.managed_settings["tailrocks-skill-authoring-skills"]
   id = "tailrocks-skill-authoring-skills"
 }
@@ -440,6 +435,11 @@ import {
 }
 
 import {
+  to = module.repository_policy.github_repository_ruleset.protect_main["trailrock"]
+  id = "trailrock:29144780"
+}
+
+import {
   to = module.repository_policy.github_repository_ruleset.protect_main["tuiscotti"]
   id = "tuiscotti:23746094"
 }
@@ -662,6 +662,11 @@ import {
 import {
   to = module.repository_policy.github_repository_ruleset.protect_tags["termpane"]
   id = "termpane:23746073"
+}
+
+import {
+  to = module.repository_policy.github_repository_ruleset.protect_tags["trailrock"]
+  id = "trailrock:29144778"
 }
 
 import {
