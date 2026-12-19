@@ -179,11 +179,6 @@ import {
 }
 
 import {
-  to = module.repository_policy.github_repository.managed_settings["tailrocks-rust-skills"]
-  id = "tailrocks-rust-skills"
-}
-
-import {
   to = module.repository_policy.github_repository.managed_settings["tailrocks-skill-authoring-skills"]
   id = "tailrocks-skill-authoring-skills"
 }

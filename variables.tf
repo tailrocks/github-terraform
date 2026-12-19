@@ -322,6 +322,8 @@ variable "repository_policies" {
       required_checks = ["Required"]
     }
     "tailrocks-rust-skills" = {
+      # Replaced by the plugin rust in tailrocks/tailrocks-plugins.
+      archived        = true
       visibility      = "public"
       required_checks = ["Required"]
     }
