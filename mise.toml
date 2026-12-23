@@ -10,7 +10,7 @@ opentofu = "1.13.13"
 # filter on it. The generated CI jobs install only the tools they name.
 rust = "1.100.1"
 # Workflow linting: the generated Jactionlint job installs these pins.
-jactionlint = "2.6.0"
+jactionlint = "2.7.2"
 shellcheck = "0.11.0"
 # velnor-gen writes the CI workflow. Linux takes the release asset. The
 # release has no macOS asset, so macOS builds the same commit from source.
