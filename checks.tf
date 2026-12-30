@@ -14,7 +14,7 @@ check "mandatory_target_repositories_present" {
       "schemalane", "tablerock", "tailrocks-asd-ste100-skills",
       "tailrocks-code-quality-skills", "tailrocks-contribution-skills",
       "tailrocks-gradle-conventions", "tailrocks-logo",
-      "tailrocks-macos-skills",
+      "tailrocks-macos-skills", "tailrocks-plugins",
       "tailrocks-pull-request-skills", "tailrocks-repository-skills",
       "tailrocks-roadmap-skills", "tailrocks-rust-skills",
       "tailrocks-skill-authoring-skills", "tailrocks-skills",
@@ -25,7 +25,7 @@ check "mandatory_target_repositories_present" {
       "velnor-apt-legacy", "velnor-lab", "velnor-legacy", "velnor-new", "vision",
       "weavelane",
     ])
-    error_message = "repository_policies must contain exactly the 52 managed tailrocks repositories."
+    error_message = "repository_policies must contain exactly the 53 managed tailrocks repositories."
   }
 }
 
