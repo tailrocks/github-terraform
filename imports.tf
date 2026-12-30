@@ -165,6 +165,11 @@ import {
 }
 
 import {
+  to = module.repository_policy.github_repository.managed_settings["tailrocks-plugins"]
+  id = "tailrocks-plugins"
+}
+
+import {
   to = module.repository_policy.github_repository.managed_settings["tailrocks-pull-request-skills"]
   id = "tailrocks-pull-request-skills"
 }

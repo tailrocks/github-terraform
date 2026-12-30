@@ -308,6 +308,14 @@ variable "repository_policies" {
       visibility      = "public"
       required_checks = ["Required"]
     }
+    "tailrocks-plugins" = {
+      # Private on the free plan: GitHub refuses rulesets here (403 "Upgrade to GitHub Pro"),
+      # so the module declares none for it. Check list kept for the day it goes public.
+      # local.check_templates.dco_required
+      visibility          = "private"
+      required_checks     = ["DCO", "Required"]
+      required_check_apps = { DCO = 974774 }
+    }
     "tailrocks-pull-request-skills" = {
       visibility      = "public"
       required_checks = ["Required"]

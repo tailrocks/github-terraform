@@ -4,13 +4,13 @@
 min_version = { hard = "2026.11.1", soft = "2026.11.12" }
 
 [tools]
-opentofu = "1.13.1"
+opentofu = "1.13.14"
 # The macOS velnor-gen pin below builds from source with Cargo, and mise installs every
 # project tool before any task runs, so Rust is pinned here; velnor-gen refuses an `os`
 # filter on it. The generated CI jobs install only the tools they name.
-rust = "1.100.0"
+rust = "1.101.0"
 # Workflow linting: the generated Jactionlint job installs these pins.
-jactionlint = "2.6.0"
+jactionlint = "2.7.2"
 shellcheck = "0.11.0"
 # velnor-gen writes the CI workflow. Linux takes the release asset. The
 # release has no macOS asset, so macOS builds the same commit from source.
@@ -27,8 +27,8 @@ shellcheck = "0.11.0"
 #      refreshes mise.lock.
 #   5. `velnor-gen --root . generate`, then `velnor-gen --root . check --verify-release`.
 # The version here must equal the version in .velnor/rust-ci.lock.
-"github:tailrocks/velnor-new" = { version = "tools-v0.1.116", matching = "velnor-gen", os = ["linux"] }
-"cargo:https://github.com/tailrocks/velnor-new" = { version = "rev:5e3c38d6eca734106e0f2b0e677f9191be26c012", crate = "velnor-gen", os = ["macos"] }
+"github:tailrocks/velnor-new" = { version = "tools-v0.1.143", matching = "velnor-gen", os = ["linux"] }
+"cargo:https://github.com/tailrocks/velnor-new" = { version = "rev:f173ff1e1380fa61e766c863b2d577ce36fe1477", crate = "velnor-gen", os = ["macos"] }
 
 [settings]
 lockfile = true
