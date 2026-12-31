@@ -8,9 +8,10 @@ check "mandatory_target_repositories_present" {
     condition = toset(keys(var.repository_policies)) == toset([
       "cloudflare-tofu", "github-terraform", "graphql-java-datetime", "holla",
       "holla-apt", "homebrew-holla", "homebrew-parallax", "homebrew-ruxel",
-      "homebrew-tablerock", "homebrew-velnor-legacy", "jambalaya", "parallax",
+      "homebrew-tablerock", "homebrew-velnor-legacy", "jambalaya", "juniper",
+      "parallax",
       "parallax-telemetry-playground", "pg-bigdecimal", "pgquill",
-      "renovate-rust", "repo-scan", "rigweft", "rust-repository-policy", "ruxel",
+      "renovate-rust", "repolane", "repo-scan", "rigweft", "rust-repository-policy", "ruxel",
       "schemalane", "tablerock", "tailrocks-asd-ste100-skills",
       "tailrocks-code-quality-skills", "tailrocks-contribution-skills",
       "tailrocks-gradle-conventions", "tailrocks-logo",
@@ -25,7 +26,7 @@ check "mandatory_target_repositories_present" {
       "velnor-apt-legacy", "velnor-lab", "velnor-legacy", "velnor-new", "vision",
       "weavelane",
     ])
-    error_message = "repository_policies must contain exactly the 53 managed tailrocks repositories."
+    error_message = "repository_policies must contain exactly the 55 managed tailrocks repositories."
   }
 }
 
