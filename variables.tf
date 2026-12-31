@@ -219,6 +219,12 @@ variable "repository_policies" {
       required_checks = []
       no_ci_reason    = "Live protect-main ruleset carries no required status-check rule; no CI workflow emits a status context."
     }
+    "juniper" = {
+      # local.check_templates.dco_required; public OSS federation fork of graphql-rust/juniper (Apache-2.0)
+      visibility          = "public"
+      required_checks     = ["DCO", "Required"]
+      required_check_apps = { DCO = 974774 }
+    }
     "parallax" = {
       # local.check_templates.dco_required
       visibility          = "public"
@@ -245,6 +251,12 @@ variable "repository_policies" {
       visibility      = "public"
       required_checks = []
       no_ci_reason    = "No CI workflow emits a status context; DCO app results are not a CI check."
+    }
+    "repolane" = {
+      # local.check_templates.dco_required; public OSS CoW workspace CLI (Apache-2.0)
+      visibility          = "public"
+      required_checks     = ["DCO", "Required"]
+      required_check_apps = { DCO = 974774 }
     }
     "repo-scan" = {
       # local.check_templates.required_only
